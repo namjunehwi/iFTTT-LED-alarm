@@ -15,3 +15,10 @@ ThingSpeak의 React가 Field 2 값이 1로 들어온 순간을 감지하면, 연
 웹훅 신호를 받은 IFTTT 애플릿(Applet)이 즉시 실행되면서 스마트폰의 IFTTT 앱으로 푸시 알림을 띄웁니다.
 
 <img width="1200" height="404" alt="gemini-svg" src="https://github.com/user-attachments/assets/08ea44be-d5d3-4b5c-a5b9-4c78fe0d820a" />
+
+시연 영상입니다.
+
+https://github.com/user-attachments/assets/5cd92392-ca1e-4815-bc63-4eebebb20b99
+
+영상에서 바로 즉각적으로 알림이 오지 않는 이유는 위의 모든 과정이 지나가면서 조금씩의 딜레이가 생깁니다. (p5.js에서 thingspeak에 값을 전달할 때, thingspeak의 thingHTTP를 실행할 때 등)
+그렇기 때문에 조금의 지연이 생깁니다. 해결하기 위해서는 thingspeak의 업데이트 주기를 더 빠르게 변경하고, thingHTTP를 실행해 IFTTT에 신호를 더 잘 보내기 위해 인터넷 연결 상태를 점검해보는 등의 노력이 필요합니다.
