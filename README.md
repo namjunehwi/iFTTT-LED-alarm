@@ -14,4 +14,4 @@ ThingSpeak의 React가 Field 2 값이 1로 들어온 순간을 감지하면, 연
 4. 푸시 알림 수신 (IFTTT Webhooks → IFTTT 앱)
 웹훅 신호를 받은 IFTTT 애플릿(Applet)이 즉시 실행되면서 스마트폰의 IFTTT 앱으로 푸시 알림을 띄웁니다.
 
-<img width="300" height="101" alt="gemini-svg" src="https://github.com/user-attachments/assets/08ea44be-d5d3-4b5c-a5b9-4c78fe0d820a" />
+<img width="1200" height="404" alt="gemini-svg" src="https://github.com/user-attachments/assets/08ea44be-d5d3-4b5c-a5b9-4c78fe0d820a" />
